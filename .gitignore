@@ -1,0 +1,14 @@
+# Build & Simulation artifacts
+obj_dir/
+*.vcd
+*.fst
+*.vvp
+*.log
+
+# OpenLane working runs (final deliverables are curated under results/final and reports/)
+runs/
+
+# OS / Editor
+.DS_Store
+*.swp
+*~
