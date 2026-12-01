@@ -1,0 +1,8 @@
+{
+  "DESIGN_NAME": "wallace_tree_multiplier",
+  "VERILOG_FILES": "dir::src/*.v",
+  "CLOCK_PORT": "",
+  "CLOCK_PERIOD": 10,
+  "FP_CORE_UTIL": 50,
+  "PL_TARGET_DENSITY": 0.6
+}
