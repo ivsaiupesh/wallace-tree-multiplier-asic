@@ -1,0 +1,19 @@
+Design Name: wallace_tree_multiplier
+Run Directory: /design/runs/rtl2gds
+----------------------------------------
+
+Magic DRC Summary:
+Source: /design/runs/rtl2gds/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /design/runs/rtl2gds/logs/signoff/41-wallace_tree_multiplier.lef.lvs.log
+Number of nets: 396                        |Number of nets: 396                        
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /design/runs/rtl2gds/logs/signoff/44-arc.log
+Pin violations: 0
+Net violations: 0
